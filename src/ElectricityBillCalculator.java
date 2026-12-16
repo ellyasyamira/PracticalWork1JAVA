@@ -26,31 +26,28 @@ public class ElectricityBillCalculator extends javax.swing.JFrame {
     // <editor-fold defaultstate="collapsed" desc="Generated Code">//GEN-BEGIN:initComponents
     private void initComponents() {
 
-        lblCustomer = new javax.swing.JLabel();
-        txtCustomer = new javax.swing.JTextField();
-        lblUsage = new javax.swing.JLabel();
+        lblNameTitle = new javax.swing.JLabel();
+        txtCustomerName = new javax.swing.JTextField();
+        lblUsageTitle = new javax.swing.JLabel();
         txtUsage = new javax.swing.JTextField();
-        lblTotal = new javax.swing.JLabel();
-        lblTotalValue = new javax.swing.JLabel();
+        lblTotalTitle = new javax.swing.JLabel();
+        lblTotalBill = new javax.swing.JLabel();
         lblStatus = new javax.swing.JLabel();
-        lblStatusValue = new javax.swing.JLabel();
         btnCalculate = new javax.swing.JButton();
         btnClear = new javax.swing.JButton();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
         setTitle("Electricity Bill Calculator");
 
-        lblCustomer.setText("Customer Name");
+        lblNameTitle.setText("Customer Name");
 
-        lblUsage.setText("Electricity Usage (kWh)");
+        lblUsageTitle.setText("Electricity Usage (kWh)");
 
-        lblTotal.setText("Total Bill (RM)");
+        lblTotalTitle.setText("Total Bill (RM)");
 
-        lblTotalValue.setText("RM 0.00");
+        lblTotalBill.setText("RM 0.00");
 
-        lblStatus.setText("Status");
-
-        lblStatusValue.setText("Not Calculated");
+        lblStatus.setText("Initial text: Waiting for calculation");
 
         btnCalculate.setText("Calculate");
         btnCalculate.addActionListener(new java.awt.event.ActionListener() {
@@ -75,52 +72,47 @@ public class ElectricityBillCalculator extends javax.swing.JFrame {
                 .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                     .addGroup(layout.createSequentialGroup()
                         .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                            .addGroup(layout.createSequentialGroup()
-                                .addGap(105, 105, 105)
-                                .addComponent(btnCalculate)
-                                .addGap(18, 18, 18)
-                                .addComponent(btnClear))
-                            .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING, false)
-                                .addComponent(lblStatus, javax.swing.GroupLayout.Alignment.LEADING, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
-                                .addComponent(lblTotalValue, javax.swing.GroupLayout.Alignment.LEADING, javax.swing.GroupLayout.DEFAULT_SIZE, 79, Short.MAX_VALUE))
-                            .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING, false)
-                                .addComponent(lblStatusValue, javax.swing.GroupLayout.Alignment.LEADING, javax.swing.GroupLayout.DEFAULT_SIZE, 88, Short.MAX_VALUE)
-                                .addComponent(lblTotal, javax.swing.GroupLayout.Alignment.LEADING, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)))
-                        .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
-                    .addGroup(layout.createSequentialGroup()
-                        .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                            .addComponent(lblUsage, javax.swing.GroupLayout.PREFERRED_SIZE, 138, javax.swing.GroupLayout.PREFERRED_SIZE)
-                            .addComponent(lblCustomer, javax.swing.GroupLayout.PREFERRED_SIZE, 119, javax.swing.GroupLayout.PREFERRED_SIZE))
-                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 49, Short.MAX_VALUE)
+                            .addComponent(lblUsageTitle, javax.swing.GroupLayout.PREFERRED_SIZE, 138, javax.swing.GroupLayout.PREFERRED_SIZE)
+                            .addComponent(lblNameTitle, javax.swing.GroupLayout.PREFERRED_SIZE, 119, javax.swing.GroupLayout.PREFERRED_SIZE))
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 135, Short.MAX_VALUE)
                         .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                             .addComponent(txtUsage, javax.swing.GroupLayout.PREFERRED_SIZE, 157, javax.swing.GroupLayout.PREFERRED_SIZE)
-                            .addComponent(txtCustomer, javax.swing.GroupLayout.PREFERRED_SIZE, 157, javax.swing.GroupLayout.PREFERRED_SIZE))
-                        .addGap(50, 50, 50))))
+                            .addComponent(txtCustomerName, javax.swing.GroupLayout.PREFERRED_SIZE, 157, javax.swing.GroupLayout.PREFERRED_SIZE))
+                        .addGap(50, 50, 50))
+                    .addGroup(layout.createSequentialGroup()
+                        .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                            .addComponent(lblTotalBill, javax.swing.GroupLayout.PREFERRED_SIZE, 79, javax.swing.GroupLayout.PREFERRED_SIZE)
+                            .addComponent(lblTotalTitle, javax.swing.GroupLayout.PREFERRED_SIZE, 88, javax.swing.GroupLayout.PREFERRED_SIZE)
+                            .addComponent(lblStatus, javax.swing.GroupLayout.PREFERRED_SIZE, 274, javax.swing.GroupLayout.PREFERRED_SIZE))
+                        .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
+                    .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, layout.createSequentialGroup()
+                        .addComponent(btnCalculate)
+                        .addGap(18, 18, 18)
+                        .addComponent(btnClear)
+                        .addGap(159, 159, 159))))
         );
         layout.setVerticalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(layout.createSequentialGroup()
                 .addGap(79, 79, 79)
                 .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                    .addComponent(txtCustomer, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addComponent(lblCustomer))
+                    .addComponent(txtCustomerName, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(lblNameTitle))
                 .addGap(18, 18, 18)
                 .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                    .addComponent(lblUsage)
+                    .addComponent(lblUsageTitle)
                     .addComponent(txtUsage, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
                 .addGap(18, 18, 18)
-                .addComponent(lblTotal)
+                .addComponent(lblTotalTitle)
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
-                .addComponent(lblTotalValue)
-                .addGap(18, 18, 18)
-                .addComponent(lblStatus)
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
-                .addComponent(lblStatusValue)
+                .addComponent(lblTotalBill)
                 .addGap(12, 12, 12)
+                .addComponent(lblStatus)
+                .addGap(18, 18, 18)
                 .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                    .addComponent(btnCalculate)
-                    .addComponent(btnClear))
-                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
+                    .addComponent(btnClear)
+                    .addComponent(btnCalculate))
+                .addContainerGap(101, Short.MAX_VALUE))
         );
 
         setBounds(0, 0, 500, 380);
@@ -128,42 +120,45 @@ public class ElectricityBillCalculator extends javax.swing.JFrame {
 
     private void btnCalculateActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnCalculateActionPerformed
         // TODO add your handling code here:
-       try {
-            String name = txtCustomer.getText().trim();
-            double usage = Double.parseDouble(txtUsage.getText());
+        String customerName = txtCustomerName.getText().trim();
+        String usageInput = txtUsage.getText().trim();
 
-            if (name.isEmpty() || usage < 0) {
-            JOptionPane.showMessageDialog(this,
-            "Please enter valid information!");
+        if (customerName.isEmpty() || usageInput.isEmpty()) {
+            lblStatus.setText("Status: Please enter both Customer Name and Electricity Usage.");
+        return;
+}
+
+        try {
+    
+            double usage = Double.parseDouble(usageInput);
+            if (usage < 0) {
+            lblStatus.setText("Status: Electricity usage cannot be negative.");
         return;
     }
 
-    double bill;
-
-    if (usage <= 200) {
-        bill = usage * 0.30;
+        double totalBill;
+             if (usage <= 200) {
+             totalBill = usage * 0.30;
     } else {
-        bill = (200 * 0.30) + ((usage - 200) * 0.50);
+            totalBill = (200 * 0.30) + ((usage - 200) * 0.50);
     }
 
-    lblTotalValue.setText("RM " + String.format("%.2f", bill));
+    
+            lblTotalBill.setText(String.format("RM %.2f", totalBill));
+            lblStatus.setText("Status: Calculation successful for " + customerName);
 
-    lblStatusValue.setText("Calculated");
-
-} catch (NumberFormatException e) {
-    JOptionPane.showMessageDialog(this,
-        "Please enter a valid number!");
+}   catch (NumberFormatException ex) {
+    
+            lblStatus.setText("Status: Invalid input. Please enter a valid number for usage.");
 }
- 
     }//GEN-LAST:event_btnCalculateActionPerformed
 
     private void btnClearActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnClearActionPerformed
         // TODO add your handling code here:
-        txtCustomer.setText("");
+        txtCustomerName.setText("");
         txtUsage.setText("");
-
-        lblTotalValue.setText("RM 0.00");
-        lblStatusValue.setText("Not Calculated");
+        lblTotalBill.setText("RM 0.00");
+        lblStatus.setText("Status: Waiting for calculation...");
     }//GEN-LAST:event_btnClearActionPerformed
 
     /**
@@ -204,13 +199,12 @@ public class ElectricityBillCalculator extends javax.swing.JFrame {
     // Variables declaration - do not modify//GEN-BEGIN:variables
     private javax.swing.JButton btnCalculate;
     private javax.swing.JButton btnClear;
-    private javax.swing.JLabel lblCustomer;
+    private javax.swing.JLabel lblNameTitle;
     private javax.swing.JLabel lblStatus;
-    private javax.swing.JLabel lblStatusValue;
-    private javax.swing.JLabel lblTotal;
-    private javax.swing.JLabel lblTotalValue;
-    private javax.swing.JLabel lblUsage;
-    private javax.swing.JTextField txtCustomer;
+    private javax.swing.JLabel lblTotalBill;
+    private javax.swing.JLabel lblTotalTitle;
+    private javax.swing.JLabel lblUsageTitle;
+    private javax.swing.JTextField txtCustomerName;
     private javax.swing.JTextField txtUsage;
     // End of variables declaration//GEN-END:variables
 }
